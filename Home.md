@@ -1,0 +1,1 @@
+Hii!! This is a club for heartbreak guyys. Only you have to do this that we will give you a dare and you have to do it otherwise you will have to tell your secrets to us. We will keep this secrets private.. 
